@@ -1,9 +1,10 @@
 # ohsome Dashboard
 
 Auf dieser Seite findest du eine einfache Übersicht darüber, wie du dich im [ohsome Dashboard](https://dashboard.ohsome.org/en/#backend=ohsomeApi&groupBy=none&time=%2F2026-02-19T12%3A00Z%2FP1M&key=natural&value=tree&types=node&measure=count) zurechtfindest.
-Im oberen linken Reiter kannst du zwischen den *OSM-Zeitreihen* und den *OSM-Qualitätsanalysen* wählen.
+Im oberen linken Reiter kannst du zwischen den *OSM-Zeitreihen*, den *OSM-Qualitätsanalysen* und der *Datenextraktion* wählen.
 Die *Zeitreihen* geben dir Einblicke in die Entwicklung der OSM-Daten für jede Region und jeden Zeitraum.
 Die *Qualitätsanalysen* bieten viele verschiedene Indikatoren, mit denen du OSM-Daten für dein Interessensgebiet validieren kannst.
+Über die *Datenextraktion* kannst du OSM-Daten für dein Untersuchungsgebiet direkt herunterladen.
 
 Klicke oben links auf den Reiter *OSM-Qualitätsanalysen* um das Dashboard umzustellen.
 Das Dashboard ist in verschiedene Bereiche aufgeteilt, die unterschiedliche Schritte der Analyse beeinflussen:

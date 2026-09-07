@@ -2,11 +2,12 @@
 
 On this page you'll find a quick overview of how to find your way around the [ohsome
 Dashboard](https://dashboard.ohsome.org/en/#backend=ohsomeApi&groupBy=none&time=%2F2026-02-19T12%3A00Z%2FP1M&key=natural&value=tree&types=node&measure=count).
-In the top-left tab you can switch between *OSM History Stats* and *OSM Quality Analyses*.
+In the top-left tab you can switch between *OSM History Stats*, *OSM Quality Analyses* and *Data Extraction*.
 The *History Stats* give you insight into how OSM data has developed for any region and any
 period.
 The *Quality Analyses* offer many different indicators you can use to validate OSM data for your
 area of interest.
+The *Data Extraction* tab lets you download OSM data directly for your area of interest.
 
 Click the *OSM Quality Analyses* tab in the top left to switch the dashboard over.
 The dashboard is split into different sections, each affecting a different step of the analysis:
