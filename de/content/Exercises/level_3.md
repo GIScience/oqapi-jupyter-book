@@ -6,6 +6,10 @@ Die Automatisierung, z.B. mittels Python, ermöglicht es die OSM-Datenqualität 
 
 Die [Dokumentation der API]([https://api.quality.ohsome.org/v1/docs) beschreibt die einzelnen API-Endpunkte und wie diese genutzt werden können.
 
+Um eine Anfrage an OQAPI zu senden, wird ein API-Schlüssel benötigt. Den API-Schlüssel finden Sie in [Ihrem HeiGIT-Benutzerkonto](https://account.heigit.org/manage/key).
+Fügen Sie den Schlüssel am Anfang jedes Skripts an der Stelle `YOUR_API_KEY` ein.
+Beispielabfragen für alle Indikatoren finden Sie in unseren [Tutorials](https://github.com/GIScience/ohsome-quality-api-examples).
+
 ## Aktualität
 ```python
 

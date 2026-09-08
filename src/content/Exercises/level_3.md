@@ -9,6 +9,10 @@ regions and then compare them systematically.
 The [API documentation](https://api.quality.ohsome.org/v1/docs) describes the individual API
 endpoints and how to use them.
 
+To run a request to OQAPI, you need a API key. You can find your API key in [your HeiGIT User Account](https://account.heigit.org/manage/key).
+Insert the key at the top of each script at `YOUR_API_KEY`.
+Example queries for all indicators can be found in our [tutorials](https://github.com/GIScience/ohsome-quality-api-examples).
+
 ## Currentness
 ```python
 
