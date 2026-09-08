@@ -20,6 +20,12 @@ nach Tags (Kennzeichnungen), Typen, Regionen und Zeit.
 Die ohsome Quality API bietet Zugriff auf Informationen zur Qualität von
 OSM-Daten für spezifische Regionen und Anwendungsfälle.
 
+:::{admonition} Nutzerkonto erforderlich
+:class: important
+Um das ohsome Dashboard zu nutzen, benötigst du ein kostenloses HeiGIT-Nutzerkonto.
+Du kannst dich [hier](https://account.heigit.org/signup) oder direkt im Dashboard registrieren und dich anschließend mit deinem Konto anmelden.
+:::
+
 :::{admonition} Datenqualität analysieren im ohsome Dashboard
 :class: tip
 1. Analyseregion wählen
